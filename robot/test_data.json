@@ -1,0 +1,12 @@
+[
+    {
+        "Test Name": "Login with valid credentials",
+        "Username": "user1",
+        "Password": "password123"
+    },
+    {
+        "Test Name": "Login with invalid credentials",
+        "Username": "user2",
+        "Password": "wrongpassword"
+    }
+]

@@ -1,0 +1,8 @@
+[69620:62104:0910/170747.059:INFO:components\enterprise\browser\controller\chrome_browser_cloud_management_controller.cc:206] No machine level policy manager exists.
+[30236:29204:0910/170747.493:VERBOSE1:components\viz\service\main\viz_main_impl.cc:86] VizNullHypothesis is disabled (not a warning)
+[83928:84424:0910/170747.557:INFO:third_party\webrtc\rtc_base\cpu_info.cc:75] Available number of cores: 14
+[3832:61844:0910/170747.567:INFO:third_party\webrtc\rtc_base\cpu_info.cc:75] Available number of cores: 14
+[59952:56376:0910/170750.467:INFO:third_party\webrtc\rtc_base\cpu_info.cc:75] Available number of cores: 14
+[69620:51296:0910/170751.231:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+[76684:30064:0910/170753.006:WARNING:net\extras\sqlite\sqlite_persistent_store_backend_base.cc:176] Failed to post task from FlushAndNotifyInBackground@net\extras\sqlite\sqlite_persistent_store_backend_base.cc:226 to client_task_runner_.
+[76684:30064:0910/170753.006:WARNING:net\extras\sqlite\sqlite_persistent_store_backend_base.cc:176] Failed to post task from FlushAndNotifyInBackground@net\extras\sqlite\sqlite_persistent_store_backend_base.cc:226 to client_task_runner_.

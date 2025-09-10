@@ -1,0 +1,149 @@
+[
+  {
+    "id": "tc001",
+    "testcase_id": "login_001",
+    "name": "Login",
+    "steps": [
+      {
+        "id": "step001",
+        "name": "Login",
+        "request": {
+          "method": "POST",
+          "url": "${BASE_URL}/auth/token",
+          "headers": {
+            "Content-Type": "application/json"
+          },
+          "body": {
+            "username": "${USERNAME}",
+            "password": "${PASSWORD}"
+          }
+        },
+        "expected": {
+          "status_code": 200,
+          "json": {
+            "token": "exists"
+          }
+        },
+        "extract": {
+          "token": "$.token"
+        }
+      }
+    ]
+  },
+  {
+    "id": "tc002",
+    "testcase_id": "user_list_002",
+    "name": "Get User List",
+    "steps": [
+      {
+        "id": "step001",
+        "name": "Login",
+        "request": {
+          "method": "POST",
+          "url": "${BASE_URL}/auth/token",
+          "headers": {
+            "Content-Type": "application/json"
+          },
+          "body": {
+            "username": "${USERNAME}",
+            "password": "${PASSWORD}"
+          }
+        },
+        "expected": {
+          "status_code": 200,
+          "json": {
+            "token": "exists"
+          }
+        },
+        "extract": {
+          "token": "$.token"
+        }
+      },
+      {
+        "id": "step002",
+        "name": "Get User List",
+        "request": {
+          "method": "GET",
+          "url": "${BASE_URL}/ui/users",
+          "headers": {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer ${token}"
+          }
+        },
+        "expected": {
+          "status_code": 200
+        },
+        "extract": {
+          "user_id": "$.data[0].id"
+        }
+      }
+    ]
+  },
+  {
+    "id": "tc003",
+    "testcase_id": "user_detail_003",
+    "name": "Get User Detail",
+    "steps": [
+      {
+        "id": "step001",
+        "name": "Login",
+        "request": {
+          "method": "POST",
+          "url": "${BASE_URL}/auth/token",
+          "headers": {
+            "Content-Type": "application/json"
+          },
+          "body": {
+            "username": "${USERNAME}",
+            "password": "${PASSWORD}"
+          }
+        },
+        "expected": {
+          "status_code": 200,
+          "json": {
+            "token": "exists"
+          }
+        },
+        "extract": {
+          "token": "$.token"
+        }
+      },
+      {
+        "id": "step002",
+        "name": "Get User List",
+        "request": {
+          "method": "GET",
+          "url": "${BASE_URL}/ui/users",
+          "headers": {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer ${token}"
+          }
+        },
+        "expected": {
+          "status_code": 200
+        },
+        "extract": {
+          "user_id": "$.data[0].id"
+        }
+      },
+      {
+        "id": "step003",
+        "name": "Get User Detail",
+        "request": {
+          "method": "GET",
+          "url": "${BASE_URL}/detail/user/${user_id}",
+          "headers": {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer ${token}"
+          }
+        },
+        "expected": {
+          "status_code": 200,
+          "jsonpath": {
+            "$.data.avatar": ".+"
+          }
+        }
+      }
+    ]
+  }
+]

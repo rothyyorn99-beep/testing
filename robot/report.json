@@ -1,0 +1,48 @@
+{
+  "Login Test": {
+    "status": "PASS",
+    "steps": [
+      {
+        "keyword": "open_application",
+        "status": "PASS"
+      },
+      {
+        "keyword": "login_with_credentials",
+        "status": "PASS"
+      },
+      {
+        "keyword": "verify_login_successful",
+        "status": "PASS"
+      },
+      {
+        "keyword": "close_application",
+        "status": "PASS"
+      }
+    ]
+  },
+  "Search Test": {
+    "status": "PASS",
+    "steps": [
+      {
+        "keyword": "open_application",
+        "status": "PASS"
+      },
+      {
+        "keyword": "login_with_credentials",
+        "status": "PASS"
+      },
+      {
+        "keyword": "search_item",
+        "status": "PASS"
+      },
+      {
+        "keyword": "verify_search_results",
+        "status": "PASS"
+      },
+      {
+        "keyword": "close_application",
+        "status": "PASS"
+      }
+    ]
+  }
+}

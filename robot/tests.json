@@ -1,0 +1,20 @@
+[
+    {
+        "test_name": "Addition Test",
+        "keyword": "keyword_add",
+        "args": [5, 3],
+        "expected": 8
+    },
+    {
+        "test_name": "Subtraction Test",
+        "keyword": "keyword_subtract",
+        "args": [10, 4],
+        "expected": 6
+    },
+    {
+        "test_name": "Multiplication Test",
+        "keyword": "keyword_multiply",
+        "args": [7, 6],
+        "expected": 42
+    }
+]

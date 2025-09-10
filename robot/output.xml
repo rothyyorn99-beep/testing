@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 6.1.1 (Python 3.13.3 on win32)" generated="20250908 17:09:49.065" rpa="false" schemaversion="4">
+<suite id="s1" name="Test" source="D:\project\jmeter\robot\test.robot">
+<test id="s1-t1" name="Print Test Data" line="9">
+<kw name="Log Many" library="BuiltIn">
+<arg>@{TESTDATA}</arg>
+<doc>Logs the given messages as separate entries using the INFO level.</doc>
+<msg timestamp="20250908 17:09:49.095" level="INFO">Evaluate</msg>
+<msg timestamp="20250908 17:09:49.095" level="INFO">json.loads(open('testdata.json').read())</msg>
+<msg timestamp="20250908 17:09:49.095" level="INFO">modules=json</msg>
+<status status="PASS" starttime="20250908 17:09:49.095" endtime="20250908 17:09:49.095"/>
+</kw>
+<status status="PASS" starttime="20250908 17:09:49.094" endtime="20250908 17:09:49.095"/>
+</test>
+<test id="s1-t2" name="[Template]" line="12">
+<kw name="Run Test Case">
+<msg timestamp="20250908 17:09:49.097" level="FAIL">Keyword 'Run Test Case' expected 5 arguments, got 0.</msg>
+<status status="FAIL" starttime="20250908 17:09:49.097" endtime="20250908 17:09:49.097"/>
+</kw>
+<status status="FAIL" starttime="20250908 17:09:49.096" endtime="20250908 17:09:49.098">Keyword 'Run Test Case' expected 5 arguments, got 0.</status>
+</test>
+<test id="s1-t3" name="${test_name}" line="13">
+<kw>
+<var>${keyword}</var>
+<var>${a}</var>
+<var>${b}</var>
+<var>${expected}</var>
+<msg timestamp="20250908 17:09:49.100" level="FAIL">Keyword name cannot be empty.</msg>
+<status status="FAIL" starttime="20250908 17:09:49.100" endtime="20250908 17:09:49.100"/>
+</kw>
+<status status="FAIL" starttime="20250908 17:09:49.100" endtime="20250908 17:09:49.101">Keyword name cannot be empty.</status>
+</test>
+<status status="FAIL" starttime="20250908 17:09:49.066" endtime="20250908 17:09:49.101"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="2" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat pass="1" fail="2" skip="0" id="s1" name="Test">Test</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

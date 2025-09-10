@@ -1,0 +1,16 @@
+{
+  "features": {
+    "Privacy": [
+      "Ad Blocker",
+      "Incognito",
+      "VPN"
+    ],
+    "Appearance": [
+      "Dark Mode"
+    ],
+    "Developer": [
+      "Developer Mode",
+      "Extensions Enabled"
+    ]
+  }
+}
